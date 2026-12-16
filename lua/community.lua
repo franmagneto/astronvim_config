@@ -17,6 +17,7 @@ return {
   { import = "astrocommunity.pack.docker" },
   { import = "astrocommunity.pack.cpp" },
   { import = "astrocommunity.pack.python" },
+  { import = "astrocommunity.pack.java" },
 
   -- AI
   { import = "astrocommunity.ai.opencode-nvim" },
