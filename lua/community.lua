@@ -18,6 +18,7 @@ return {
   { import = "astrocommunity.pack.cpp" },
   { import = "astrocommunity.pack.python" },
   { import = "astrocommunity.pack.java" },
+  { import = "astrocommunity.pack.html-css" },
 
   -- AI
   { import = "astrocommunity.ai.opencode-nvim" },
