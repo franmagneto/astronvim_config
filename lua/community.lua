@@ -25,4 +25,7 @@ return {
 
   -- Colorschemes
   { import = "astrocommunity.colorscheme.catppuccin" },
+
+  -- Note taking
+  { import = "astrocommunity.note-taking.global-note-nvim" },
 }
